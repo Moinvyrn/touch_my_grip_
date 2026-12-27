@@ -2,10 +2,10 @@
 
 A clickable Flutter mockup of **gr1p_ai**, an app concept that scans your hand with the phone camera and recommends a firearm that fits your grip ("Precision with a hand scan, perfect firearm match").
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Android-lightgrey)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![Platform](.github/badges/platform-android.svg)
+![License](.github/badges/license-mit.svg)
 
 > UI mockup only. There is no hand analysis, recommendation logic, backend or real login. The home screen uses placeholder content, and the camera screen shows a live preview but does not process images.
 >
