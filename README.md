@@ -9,7 +9,6 @@ A clickable Flutter mockup of **gr1p_ai**, an app concept that scans your hand w
 
 > UI mockup only. There is no hand analysis, recommendation logic, backend or real login. The home screen uses placeholder content, and the camera screen shows a live preview but does not process images.
 >
-> Related: [gr1p_ai_v1](https://github.com/Moinvyrn/gr1p_ai_v1) is the placeholder repo for the same concept; the code lives here.
 
 ## Screens
 
